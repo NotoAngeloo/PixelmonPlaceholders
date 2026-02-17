@@ -1,0 +1,4 @@
+name: PixelmonPlaceholders
+version: '${version}'
+main: me.angeloo.pixelmonplaceholders.PixelmonPlaceholders
+api-version: '1.21'
